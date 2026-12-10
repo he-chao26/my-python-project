@@ -1,6 +1,6 @@
 def add(a, b):
-    # 临时改错，制造测试失败
-    return a * b
+    # 修改正确，再次测试
+    return a + b
 
 def multiply(a, b):
     # 返回两个参数的积
